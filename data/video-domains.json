@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updated_at": "2027-01-01T16:40:22.388Z",
+  "domains": {
+    "doudou520.online": {
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "last_run": null,
+      "hit_runs": 0,
+      "evidence": [],
+      "hosts": [],
+      "allowlisted": true,
+      "source": "allowlist"
+    },
+    "weilaiyunfu.xyz": {
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "last_run": "2027-01-01T16:40:22.388Z",
+      "hit_runs": 1,
+      "evidence": [
+        "m3u8"
+      ],
+      "hosts": [
+        "hls.weilaiyunfu.xyz"
+      ],
+      "allowlisted": true,
+      "source": "allowlist"
+    },
+    "wobiuy.cn": {
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "last_run": null,
+      "hit_runs": 0,
+      "evidence": [],
+      "hosts": [],
+      "allowlisted": true,
+      "source": "allowlist"
+    },
+    "zhixunkeji.xyz": {
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "last_run": "2027-01-01T16:40:22.388Z",
+      "hit_runs": 1,
+      "evidence": [
+        "manifest:segment",
+        "segment"
+      ],
+      "hosts": [
+        "ts.zhixunkeji.xyz",
+        "ts3.zhixunkeji.xyz"
+      ],
+      "allowlisted": true,
+      "source": "allowlist"
+    }
+  }
+}

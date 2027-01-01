@@ -1,0 +1,5 @@
+# 手工确认的视频 CDN 根域名：始终保留在 provider 中
+weilaiyunfu.xyz
+wobiuy.cn
+zhixunkeji.xyz
+doudou520.online

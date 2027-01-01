@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T16:40:22.388Z",
+  "attempted": 3,
+  "videoArticles": 2,
+  "observed": [
+    "weilaiyunfu.xyz",
+    "zhixunkeji.xyz"
+  ],
+  "observations": [
+    {
+      "root": "weilaiyunfu.xyz",
+      "hosts": [
+        "hls.weilaiyunfu.xyz"
+      ],
+      "evidence": [
+        "m3u8"
+      ]
+    },
+    {
+      "root": "zhixunkeji.xyz",
+      "hosts": [
+        "ts.zhixunkeji.xyz",
+        "ts3.zhixunkeji.xyz"
+      ],
+      "evidence": [
+        "manifest:segment",
+        "segment"
+      ]
+    }
+  ],
+  "added": [
+    "doudou520.online",
+    "weilaiyunfu.xyz",
+    "wobiuy.cn",
+    "zhixunkeji.xyz"
+  ],
+  "removed": [],
+  "providerDomains": [
+    "doudou520.online",
+    "weilaiyunfu.xyz",
+    "wobiuy.cn",
+    "zhixunkeji.xyz"
+  ],
+  "dryRun": false,
+  "articles": [
+    {
+      "url": "https://www.hjw01.com/archives/201158/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201171/",
+      "hasPlayer": true,
+      "roots": [
+        "weilaiyunfu.xyz",
+        "zhixunkeji.xyz"
+      ],
+      "state": {
+        "exists": true,
+        "paused": false,
+        "currentTime": 8.9,
+        "duration": 348.1,
+        "readyState": 4,
+        "error": null
+      },
+      "error": null
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201164/",
+      "hasPlayer": true,
+      "roots": [
+        "weilaiyunfu.xyz",
+        "zhixunkeji.xyz"
+      ],
+      "state": {
+        "exists": true,
+        "paused": false,
+        "currentTime": 7.8,
+        "duration": 371.8,
+        "readyState": 4,
+        "error": null
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+name: Update hjw01 video rules
+
+on:
+  schedule:
+    # GitHub cron uses UTC. 19:23 UTC = 03:23 Asia/Shanghai next day.
+    - cron: "23 19 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only crawl and print the result; do not commit files"
+        required: false
+        type: boolean
+        default: false
+      max_articles:
+        description: "Maximum video articles to open in this run"
+        required: false
+        type: string
+        default: ""
+      article_urls:
+        description: "Optional article URLs (comma or newline separated); skips auto discovery"
+        required: false
+        type: string
+        default: ""
+      force_publish:
+        description: "Allow removing more domains than MAX_REMOVE_RATIO"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hjw01-video-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: pnpm
+
+      - name: Install Node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Run unit tests
+        run: pnpm test
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: playwright-${{ runner.os }}-
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Crawl video domains and render provider
+        env:
+          TZ: Asia/Shanghai
+          # Optional. Leave the secret unset when GitHub-hosted runners can reach the site directly.
+          CRAWL_PROXY_URL: ${{ secrets.CRAWL_PROXY_URL }}
+          TARGET_BASE_URL: ${{ vars.TARGET_BASE_URL }}
+          DISCOVERY_PATHS: ${{ vars.DISCOVERY_PATHS }}
+          FALLBACK_ARTICLES: ${{ vars.FALLBACK_ARTICLES }}
+          MAX_ARTICLES: ${{ github.event.inputs.max_articles || vars.MAX_ARTICLES || '6' }}
+          PLAY_WAIT_MS: ${{ vars.PLAY_WAIT_MS || '10000' }}
+          RETENTION_DAYS: ${{ vars.RETENTION_DAYS || '14' }}
+          STALE_DAYS: ${{ vars.STALE_DAYS || '30' }}
+          MIN_VERIFIED_DOMAINS: ${{ vars.MIN_VERIFIED_DOMAINS || '1' }}
+          MAX_REMOVE_RATIO: ${{ vars.MAX_REMOVE_RATIO || '0.5' }}
+          PROVIDER_PATH: ${{ vars.PROVIDER_PATH || 'rules/hjw01-video.yaml' }}
+          ARTICLE_URLS: ${{ github.event.inputs.article_urls }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          FORCE_PUBLISH: ${{ github.event.inputs.force_publish || vars.FORCE_PUBLISH || '0' }}
+        run: pnpm crawl
+
+      - name: Commit updated provider and history
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules/hjw01-video.yaml data/video-domains.json data/last-run.json
+          if git diff --cached --quiet; then
+            echo "No provider/history changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(rules): update hjw01 video domains $(date -u +%F)"
+          git push

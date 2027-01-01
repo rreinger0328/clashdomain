@@ -1,0 +1,20 @@
+# 不参与视频规则发布的根域名（主站、图片/CDN、接口、广告、统计等）
+hjw01.com
+hiqmu9.top
+ljsjlr.cn
+otjkhlcnu.cc
+ybybtaglj.cc
+smartrecoedge.com
+smartxreco.com
+zgqqdllqu.cc
+qtcqacxq.cc
+dc-report1.cc
+znigddzwz.cc
+google.com
+google-analytics.com
+googletagmanager.com
+yandex.ru
+yandex.net
+addtoany.com
+cloudflareinsights.com
+cloudflare.com

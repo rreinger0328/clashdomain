@@ -1,0 +1,19 @@
+{
+  "name": "hjw01-video-rules",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily hjw01.com video-domain discovery -> Mihomo/Nikki rule-provider",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "crawl": "node crawler/run.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.57.0",
+    "tldts": "7.0.19"
+  }
+}
