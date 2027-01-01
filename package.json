@@ -13,7 +13,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "playwright": "1.57.0",
-    "tldts": "7.0.19"
+    "playwright": "1.66.1",
+    "tldts": "7.6.10"
   }
 }
