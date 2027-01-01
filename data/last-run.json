@@ -1,13 +1,26 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T16:40:22.388Z",
+  "generatedAt": "2027-01-01T16:45:18.647Z",
   "attempted": 3,
   "videoArticles": 2,
   "observed": [
+    "doudou520.online",
     "weilaiyunfu.xyz",
     "zhixunkeji.xyz"
   ],
   "observations": [
+    {
+      "root": "doudou520.online",
+      "hosts": [
+        "tx-vv.doudou520.online"
+      ],
+      "evidence": [
+        "key",
+        "manifest:key",
+        "manifest:segment",
+        "segment"
+      ]
+    },
     {
       "root": "weilaiyunfu.xyz",
       "hosts": [
@@ -24,17 +37,11 @@
         "ts3.zhixunkeji.xyz"
       ],
       "evidence": [
-        "manifest:segment",
-        "segment"
+        "manifest:segment"
       ]
     }
   ],
-  "added": [
-    "doudou520.online",
-    "weilaiyunfu.xyz",
-    "wobiuy.cn",
-    "zhixunkeji.xyz"
-  ],
+  "added": [],
   "removed": [],
   "providerDomains": [
     "doudou520.online",
@@ -55,14 +62,15 @@
       "url": "https://www.hjw01.com/archives/201171/",
       "hasPlayer": true,
       "roots": [
+        "doudou520.online",
         "weilaiyunfu.xyz",
         "zhixunkeji.xyz"
       ],
       "state": {
         "exists": true,
         "paused": false,
-        "currentTime": 8.9,
-        "duration": 348.1,
+        "currentTime": 9.9,
+        "duration": 348,
         "readyState": 4,
         "error": null
       },
@@ -72,14 +80,15 @@
       "url": "https://www.hjw01.com/archives/201164/",
       "hasPlayer": true,
       "roots": [
+        "doudou520.online",
         "weilaiyunfu.xyz",
         "zhixunkeji.xyz"
       ],
       "state": {
         "exists": true,
         "paused": false,
-        "currentTime": 7.8,
-        "duration": 371.8,
+        "currentTime": 9.9,
+        "duration": 371.7,
         "readyState": 4,
         "error": null
       },
