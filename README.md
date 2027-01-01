@@ -72,8 +72,8 @@ rules:
 
 1. `RULE-SET,hjw01_video,📥 视频下载` 要放在通用规则和 `MATCH` 前面。
 2. 在 Nikki 的 UCI 自定义规则里不要直接写生成文件 `/etc/nikki/run/config.yaml`；`rule-providers` 应通过 Nikki 的 provider 配置 / mixin 覆写加入，重载时自动重建。
-3. 当前路由器上先保留之前添加的 4 条静态 UCI 规则作为兜底；确认 provider 连续几天正常更新后，再删除静态规则，全部交给 provider。
-4. 如果 GitHub raw 在路由器上被墙，改用 Pages 或 jsDelivr，或在 Mihomo 的 provider 配置里指定可用的代理。
+3. 当前路由器已经配置好 `hjw01_video` provider 和 `RULE-SET,hjw01_video,📥 视频下载`，并移除了之前临时添加的 4 条静态 UCI 规则；视频域名现在完全由 provider 管理。provider 每 21600 秒（6 小时）检查一次 GitHub 更新，GitHub Actions 每天抓取并提交。
+4. 如果以后 GitHub raw 在路由器上不可达，可以改用 Pages 或 jsDelivr，或在 Mihomo 的 provider 配置里指定可用的代理。
 
 ## GitHub Actions
 
