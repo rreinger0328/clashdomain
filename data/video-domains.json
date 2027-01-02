@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T16:45:18.647Z",
+  "updated_at": "2027-01-02T00:50:49.514Z",
   "domains": {
     "doudou520.online": {
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "last_run": "2027-01-01T16:45:18.647Z",
-      "hit_runs": 1,
+      "last_run": "2027-01-02T00:50:49.514Z",
+      "hit_runs": 2,
       "evidence": [
         "key",
         "manifest:key",
@@ -19,11 +19,28 @@
       "allowlisted": true,
       "source": "allowlist"
     },
+    "syjiaotong.mobi": {
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "last_run": "2027-01-02T00:50:49.514Z",
+      "hit_runs": 1,
+      "evidence": [
+        "key",
+        "manifest:key",
+        "manifest:segment",
+        "segment"
+      ],
+      "hosts": [
+        "ts2.syjiaotong.mobi"
+      ],
+      "allowlisted": false,
+      "source": "auto"
+    },
     "weilaiyunfu.xyz": {
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "last_run": "2027-01-01T16:45:18.647Z",
-      "hit_runs": 2,
+      "last_run": "2027-01-02T00:50:49.514Z",
+      "hit_runs": 3,
       "evidence": [
         "m3u8"
       ],
@@ -46,8 +63,8 @@
     "zhixunkeji.xyz": {
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "last_run": "2027-01-01T16:45:18.647Z",
-      "hit_runs": 2,
+      "last_run": "2027-01-02T00:50:49.514Z",
+      "hit_runs": 3,
       "evidence": [
         "manifest:segment",
         "segment"

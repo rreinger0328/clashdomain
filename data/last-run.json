@@ -1,10 +1,11 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T16:45:18.647Z",
-  "attempted": 3,
-  "videoArticles": 2,
+  "generatedAt": "2027-01-02T00:50:49.514Z",
+  "attempted": 12,
+  "videoArticles": 3,
   "observed": [
     "doudou520.online",
+    "syjiaotong.mobi",
     "weilaiyunfu.xyz",
     "zhixunkeji.xyz"
   ],
@@ -13,6 +14,18 @@
       "root": "doudou520.online",
       "hosts": [
         "tx-vv.doudou520.online"
+      ],
+      "evidence": [
+        "key",
+        "manifest:key",
+        "manifest:segment",
+        "segment"
+      ]
+    },
+    {
+      "root": "syjiaotong.mobi",
+      "hosts": [
+        "ts2.syjiaotong.mobi"
       ],
       "evidence": [
         "key",
@@ -33,7 +46,6 @@
     {
       "root": "zhixunkeji.xyz",
       "hosts": [
-        "ts.zhixunkeji.xyz",
         "ts3.zhixunkeji.xyz"
       ],
       "evidence": [
@@ -41,10 +53,13 @@
       ]
     }
   ],
-  "added": [],
+  "added": [
+    "syjiaotong.mobi"
+  ],
   "removed": [],
   "providerDomains": [
     "doudou520.online",
+    "syjiaotong.mobi",
     "weilaiyunfu.xyz",
     "wobiuy.cn",
     "zhixunkeji.xyz"
@@ -52,7 +67,39 @@
   "dryRun": false,
   "articles": [
     {
-      "url": "https://www.hjw01.com/archives/201158/",
+      "url": "https://www.hjw01.com/archives/201176/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201155/",
+      "hasPlayer": true,
+      "roots": [
+        "doudou520.online",
+        "syjiaotong.mobi",
+        "weilaiyunfu.xyz"
+      ],
+      "state": {
+        "exists": true,
+        "paused": false,
+        "currentTime": 9.9,
+        "duration": 2278.7,
+        "readyState": 4,
+        "error": null
+      },
+      "error": null
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201028/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/199933/",
       "hasPlayer": false,
       "roots": [],
       "state": null,
@@ -63,8 +110,7 @@
       "hasPlayer": true,
       "roots": [
         "doudou520.online",
-        "weilaiyunfu.xyz",
-        "zhixunkeji.xyz"
+        "weilaiyunfu.xyz"
       ],
       "state": {
         "exists": true,
@@ -75,6 +121,27 @@
         "error": null
       },
       "error": null
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201049/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201162/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201158/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
     },
     {
       "url": "https://www.hjw01.com/archives/201164/",
@@ -93,6 +160,27 @@
         "error": null
       },
       "error": null
+    },
+    {
+      "url": "https://www.hjw01.com/archives/200907/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/200841/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
+    },
+    {
+      "url": "https://www.hjw01.com/archives/201275/",
+      "hasPlayer": false,
+      "roots": [],
+      "state": null,
+      "error": "page.waitForSelector: Timeout 25000ms exceeded. Call log: - waiting for locator('.dplayer') to be visible"
     }
   ]
 }
